@@ -1,0 +1,195 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>نيزك</title>
+    <link href="https://fonts.googleapis.com/css2?family=Tajawal:wght@400;700;900&display=swap" rel="stylesheet">
+    <style>
+        :root {
+            --navy-blue: #002137; /* اللون المستوحى من الشعار */
+            --light-bg: #f4f7f9;
+            --white: #ffffff;
+            --text-dark: #001524;
+            --accent-blue: #00406c;
+        }
+
+        * { box-sizing: border-box; transition: all 0.3s ease; }
+
+        body {
+            font-family: 'Tajawal', sans-serif;
+            margin: 0;
+            background-color: var(--navy-blue); /* الخلفية الأساسية بلون الشعار */
+            color: var(--white);
+        }
+
+        .container {
+            max-width: 1000px;
+            margin: 0 auto;
+            padding: 0 20px;
+        }
+
+        /* Hero Section */
+        header {
+            text-align: center;
+            padding: 80px 20px 120px;
+            background: radial-gradient(circle at center, var(--accent-blue), var(--navy-blue));
+        }
+
+        /* مكان الشعار */
+        .logo-placeholder {
+            width: 120px;
+            height: 120px;
+            margin: 0 auto 30px;
+            background: var(--white);
+            border-radius: 50%;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            padding: 20px;
+            box-shadow: 0 10px 30px rgba(0,0,0,0.3);
+        }
+
+        .logo-placeholder img {
+            width: 100%;
+            height: auto;
+        }
+
+        h1 {
+            font-size: 2.8rem;
+            font-weight: 900;
+            margin-bottom: 15px;
+            letter-spacing: -1px;
+        }
+
+        .hero-p {
+            font-size: 1.2rem;
+            opacity: 0.8;
+            max-width: 600px;
+            margin: 0 auto 40px;
+        }
+
+        /* قسم الميزات بلون فاتح لكسر الحدة */
+        .content-section {
+            background: var(--light-bg);
+            color: var(--text-dark);
+            padding: 80px 0;
+            border-radius: 50px 50px 0 0;
+            margin-top: -50px;
+        }
+
+        .features {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+            gap: 25px;
+            margin-bottom: 60px;
+        }
+
+        .card {
+            background: var(--white);
+            padding: 40px 30px;
+            border-radius: 25px;
+            text-align: center;
+            box-shadow: 0 15px 35px rgba(0,33,55,0.05);
+            border: 1px solid #e1e8ed;
+        }
+
+        .card:hover { transform: translateY(-10px); }
+
+        .card h3 { color: var(--navy-blue); margin-bottom: 15px; }
+        .card p { color: #555; font-size: 1rem; line-height: 1.6; }
+
+        /* CTA Section */
+        .cta-box {
+            background: var(--white);
+            border: 2px solid var(--navy-blue);
+            padding: 50px 30px;
+            border-radius: 35px;
+            text-align: center;
+            max-width: 700px;
+            margin: 0 auto;
+        }
+
+        .cta-box h2 { color: var(--navy-blue); font-size: 2rem; }
+
+        .btn-whatsapp {
+            display: inline-flex;
+            align-items: center;
+            gap: 12px;
+            background: var(--navy-blue);
+            color: var(--white);
+            padding: 20px 45px;
+            border-radius: 15px;
+            text-decoration: none;
+            font-weight: 700;
+            font-size: 1.3rem;
+            margin-top: 20px;
+            box-shadow: 0 10px 25px rgba(0,33,55,0.2);
+        }
+
+        .btn-whatsapp:hover {
+            background: #25d366; /* يتحول للأخضر عند التمرير */
+            transform: scale(1.05);
+        }
+
+        footer {
+            background: var(--navy-blue);
+            text-align: center;
+            padding: 40px;
+            font-size: 0.9rem;
+            color: rgba(255,255,255,0.5);
+        }
+
+        /* Mobile */
+        @media (max-width: 600px) {
+            h1 { font-size: 2rem; }
+            .content-section { padding: 50px 0; }
+        }
+    </style>
+</head>
+<body>
+
+    <header>
+        <div class="container">
+            <div class="logo-placeholder">
+                <img src="img/n2.png" alt="Bushra Logo">
+            </div>
+            <h1>نيزك </h1>
+            <p class="hero-p">نصنع لك واجهة رقمية متكاملة تعكس احترافيتك وتجمع كل روابطك في مكان واحد.</p>
+        </div>
+    </header>
+
+    <div class="content-section">
+        <div class="container">
+            <section class="features">
+                <div class="card">
+                    <h3>⚓ حضور راسخ</h3>
+                    <p>اجعل لعلامتك التجارية صفحة تجمع فيها جميع حسابات التواصل الاجتماعي الخاصه بك.</p>
+                </div>
+                <div class="card">
+                    <h3>📱 متوافق كلياً</h3>
+                    <p>تصفح سلس وسريع من الجوال يضمن بقاء عملائك في صفحتك أطول فترة ممكنة.</p>
+                </div>
+                <div class="card">
+                    <h3>💠 باركود ذكي</h3>
+                    <p>باركود احترافي يعكس هويتك .</p>
+                </div>
+            </section>
+
+            <section class="cta-box">
+                <h2>ابدأ كبراند عالمي اليوم</h2>
+                <p>احجز مكانك الان وحصل على رابط احترافي لمتجرك .</p>
+                <br>
+                <a href="https://wa.me/966541291284?text=أسلام عليكم , اريد عمل صفحة لروابط حساباتي " class="btn-whatsapp">
+                    تواصل معنا عبر الواتساب
+                </a>
+            </section>
+        </div>
+    </div>
+
+    <footer>
+        <p>&copy; 2024 نيزك. صُنع ليكون علامة فارقة.</p>
+    </footer>
+
+</body>
+</html>
